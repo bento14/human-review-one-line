@@ -22,17 +22,20 @@ import sys
 MAX_CHARS = 180
 MAX_WORDS = 25
 
-# The review in its three beats: the verdict, the injury, the repeat.
-# Kept as parts so each beat can be read (and judged) on its own.
-VERDICT = "No reorder:"
-INJURY = "bit the inside of my cheek at lunch,"
-REPEAT = "then the same spot at dinner."
-RATING = "★☆☆☆☆"
+# The review in its beats: verdict first (the disappointed customer),
+# then the lunch injury, then the dinner repeat that earns one star.
+# Kept apart so a second editing pass can retune one beat without
+# silently breaking the sentence the other beats depend on.
+CUSTOMER_VERDICT = "No reorder:"
+FIRST_BITE = "bit the inside of my cheek at lunch,"
+SECOND_BITE = "then the same spot at dinner."
+ONE_STAR = "★☆☆☆☆"
+REVIEW_BEATS = (CUSTOMER_VERDICT, FIRST_BITE, SECOND_BITE, ONE_STAR)
 
 
 def build_review():
     """Join the beats into the single-sentence review plus its rating."""
-    return "%s %s %s %s" % (VERDICT, INJURY, REPEAT, RATING)
+    return " ".join(REVIEW_BEATS)
 
 
 def resolve_output_path():
@@ -59,6 +62,8 @@ def gate_failures(text):
         )
     if "\n" in text or "\r" in text:
         failures.append("entry must be exactly one line")
+    if not text.endswith(ONE_STAR):
+        failures.append("entry must close with its one-star rating")
     try:
         text.encode("utf-8")
     except UnicodeEncodeError:
