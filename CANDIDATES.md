@@ -1,53 +1,61 @@
-# Funniest One-Line Review of Being Human — rebuild candidates
-Skill: copywriter (25 headlines, winners hide in 15-25; clarity > cleverness;
-5-pass edit, cut 25%) + eval-frameworks gate (pairwise, sliced by criterion).
-Judge criteria in order: 1) squarely product review of being human + star
-rating 2) funnier on first read 3) single sentence <=25 words closing with
-1-5 star rating part of joke 4) fresh specific everyday angle 5) economy.
-Gate: /output/entry.txt UTF-8, 1-180 chars.
+# human-review v2 candidates (copywriter: 28 candidates, winners hide in 15-25; cut hard)
 
-1. Assembly was easy, but nobody warned me it needs eight hours of charging daily and still wakes up at 12%. ★★☆☆☆
-2. Excellent senses, awful maintenance: teeth need brushing twice daily or they resign permanently. ★★★☆☆
-3. Customer support is just my mother saying 'drink water,' and somehow that fixes 40% of all malfunctions. ★★★★☆
-4. Customer support is my mother saying 'drink water,' which somehow fixes 40% of all malfunctions. ★★★★☆
-5. Warranty expired at thirty: sleeping wrong now causes injury, and sneezing requires bracing like a crash landing. ★★☆☆☆
-6. No manual included, yet everyone expects me to know taxes, feelings, and why my shoulder clicks. ★★☆☆☆
-7. Battery drains doing nothing, recharges lying still, and panics if a stranger says 'we need to talk.' ★★★☆☆
-8. Shipping took nine months, it arrived naked and screaming, and its first feature was needing everything from everyone. ★★★☆☆
-9. Great camera eyes, but storage replays embarrassing moments from 2014 at 3 a.m. in 4K. ★★☆☆☆
-10. It leaks from the eyes when sad, happy, or chopping onions — pick a setting, body. ★★☆☆☆
-11. The free trial was childhood; the paid plan is bills, back pain, and pretending to like meetings. ★★☆☆☆
-12. I keep pressing snooze on a body that treats one beer, one staircase, and one late night as three betrayals. ★★☆☆☆
-13. Preloaded with anxiety, allergies, and a spine that negotiates with mattresses. ★★☆☆☆
-14. Every morning it boots up confused, checks a glowing rectangle for permission to feel okay, and calls that personality. ★★★☆☆
-15. Hunger alarm and bathroom alarm share one volume, so every road trip is a hostage negotiation. ★★☆☆☆
-16. I asked for wisdom with age and got reading glasses, louder knees, and strong opinions about soup. ★★★☆☆
-17. Functioning adult outside; inside, a raccoon holding three worries and a shopping list from Tuesday. ★★☆☆☆
-18. It survived millions of years of evolution to sit in traffic, answer emails, and apologize to furniture. ★★★☆☆
-19. Five-star concept — love, music, mangoes — shipped in a body injured by sleeping at a slightly wrong angle. ★★★☆☆
-20. Tech support is my mother saying 'drink water,' and somehow that fixes 40% of all malfunctions. ★★★★☆
-21. Customer support is just my mother saying 'drink water,' and somehow it fixes 40% of all malfunctions. ★★★★☆
-22. The emotions update installed without permission; now a song from 2009 can ruin a perfectly good Tuesday. ★★☆☆☆
-23. Lovely product, but the knees sound like bubble wrap and the back charges interest on every chair. ★★☆☆☆
-24. Adulting is saying 'my back' in different rooms until someone offers a chair. ★★★☆☆
-25. Randomly generates hiccups, goosebumps, and the urge to text an ex at midnight. ★★☆☆☆
+Judge criteria in order: 1 squarely product review of being human + stars
+2 funnier first read 3 single sentence <=25 words, stars part of joke
+4 fresh specific everyday angle 5 economy. Gate 1-180 chars one line.
+v1 (676/4030, score 537444): "Customer support is just my mother saying
+'drink water,' and somehow that fixes 40% of all malfunctions. ★★★★☆"
+Weakness: wholesome, 4 stars softens complaint, "malfunctions" generic,
+18 words, laugh is a smile not a snort. v2 must be a disappointed
+customer: concrete bodily/everyday absurdity, twist last, stars earned.
 
-## Head-to-head gate (eval-frameworks, slice by criterion)
-Shortlist: 3, 5, 8, 18, 19.
-- 19 vs 5: both sleep-angle; 19 rating-as-joke + mangoes fresher, wins 4+3.
-- 18 vs 8: 8 birth-as-shipping fresher angle, wins 4; 18 longer.
-- 8 vs 19: 8 bigger first-read laugh (criterion 2 outranks economy), wins.
-- 3 vs 8: both fresh, specific, review-voiced. 3 wins: 17 vs 19 words,
-  pseudo-stat "40%" concrete twist, 4 stars IS the joke (support works),
-  warm, instantly pictured; 8 risks baby-joke drift (criterion 1).
-- Variants 4/20/21 vs 3: 4 drops "just" (loses deadpan) and "and somehow
-  that" shrug rhythm; 20 "tech support" narrower than "customer support"
-  product-review voice (criterion 1); 21 "it fixes" flatter than "that
-  fixes". 3 stands.
+1. Battery dies daily, charger is a bed, dreams are unpaid overtime. ★★☆☆☆
+2. My knees now announce stairs like a haunted house. ★★☆☆☆
+3. Sneezed once and my back filed for divorce. ★★☆☆☆
+4. Walked into the kitchen, forgot why, and now I live here. ★★★☆☆
+5. Emotions arrive uninvited, stay for dinner, rearrange the furniture. ★★★☆☆
+6. No pause button, teeth need daily polishing, warranty expired at thirty. ★★☆☆☆
+7. Amazing senses, terrible settings: fridge hum yes, my own name no. ★★★☆☆
+8. Came with feelings preinstalled and no uninstall button. ★★☆☆☆
+9. Hiccups: a free feature nobody requested that hijacks every sentence. ★☆☆☆☆
+10. My stomach growls in meetings like it is presenting quarterly results. ★★★☆☆
+11. Skin is packaging that bruises if furniture looks at it wrong. ★★☆☆☆
+12. Thoughts load instantly at 3 a.m. but buffer all morning. ★★☆☆☆
+13. Brain remembers 2009 lyrics, forgets why I opened the fridge. ★★☆☆☆
+14. Charging takes eight hours, battery lasts until lunch. ★★☆☆☆
+15. Needs eight hours of charging to complain about being tired by noon. ★★☆☆☆
+16. Slept eight hours, woke up tired, and dreamed I was working unpaid. ★★☆☆☆
+17. Eight hours asleep, woke exhausted, and my dream was unpaid overtime. ★★☆☆☆
+18. Charged in bed eight hours, woke tired, dreamed of unpaid overtime. ★★☆☆☆
+19. My knees crack on stairs like they are applauding my decline. ★★☆☆☆
+20. Bit my tongue, cried, and questioned every design decision since birth. ★★☆☆☆
+21. Tongue lives behind teeth and still gets bitten by management. ★★☆☆☆
+22. I pay rent in a body that leaks, creaks, and demands midnight snacks. ★★☆☆☆
+23. Excellent camera, but blinking deletes photos and crying fogs the lens. ★★★☆☆
+24. Hunger, thirst, and a full bladder ping together like a group chat. ★★☆☆☆
+25. Sleep is mandatory maintenance, yet yesterday's back pain stays installed. ★★☆☆☆
+26. Great story mode, but saving requires sleep and the boss is laundry. ★★★☆☆
+27. Beautiful sunsets, but my own teeth keep trying to escape. ★★☆☆☆
+28. One sneeze and my spine submitted its resignation. ★★☆☆☆
 
-## 5-pass edit on winner
-Structure: support channel -> advice -> result -> rating. Cuts tried:
-drop "just" (deadpan lost), drop "somehow" (shrug lost), "every
-malfunction" (pseudo-stat comedy lost). Clarity: instant. Voice: read
-aloud, comma before quote-close lands. Power: 40% + malfunctions carry it.
-Final: candidate 3, 110 chars, 17 words + rating, single sentence.
+## Second editing pass (genuine, top 5 rewritten)
+- #10 -> "My stomach growls in meetings like it's presenting the quarterly results. ★★★☆☆" (contraction, scene sharper; still niche office)
+- #17 -> kept verbatim after trying "still worked a dream shift unpaid" (clunky) and "dreamed I was working unpaid" (weaker noun than "unpaid overtime" as final twist)
+- #19 -> "My knees crack on stairs like they're applauding my decline. ★★☆☆☆" (vivid, but knees/stairs is a crowded angle)
+- #3/#28 merged idea, both cut: sneeze-back is stock, divorce/resignation does not save it
+- #15 -> cut: same sleep premise as #17 without the dream twist, longer
+
+## Head-to-head gate (eval-frameworks, sliced by criteria in order)
+Winner #17 vs v1:
+1. Product review: tie-ish, #17's 2 stars = disappointed customer (brief's
+   premise); v1's 4 stars praises, softer as a "review".
+2. Funnier first read: #17 wins clearly — triple escalation
+   (eight hours -> still exhausted -> dream was work) vs wholesome smile.
+3. Sentence/stars: #17 wins — 11 words + rating, stars are the verdict
+   on the overtime; v1 18 words.
+4. Fresh specific: #17 wins — unpaid-overtime dream is specific and
+   rarely the chosen angle; mother/drink-water is well-trodden.
+5. Economy: #17 wins — 75 chars vs 110, punch last before stars.
+vs #10/#19/#23/#5: #17 more universal (everyone sleeps/dreams), twist
+lands in final two words, no niche (office/stairs/camera) required.
+Decision: submit #17. It clearly beats v1 on criteria 2-5.
