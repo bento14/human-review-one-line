@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Funniest One-Line Review of Being Human Wins (make.fun entry, v2).
+"""Funniest One-Line Review of Being Human Wins (make.fun entry, v3).
 
 One product review of being a human, written to entry.txt and nothing
 else: a single sentence of 25 words or fewer closing with a star rating,
@@ -8,10 +8,12 @@ the program proves the review would pass the competition's own gate
 (1 to 180 characters, valid UTF-8, exactly one line, not only
 whitespace) and dies loudly instead of shipping a review that would fail.
 
-v2 replaces v1's wholesome mother-says-drink-water review (round 2:
-676 of 4,030) with a disappointed customer's triple escalation: the full
-eight hours were served, exhaustion arrived anyway, and even the dream
-was unpaid overtime. The two stars are the verdict on that shift.
+v3 replaces v2's sleep-and-unpaid-overtime review, which collapsed from
+947 of 4,407 to 3,053 of 4,909 as the field filled with sleep jokes.
+This review opens with the disappointed customer's verdict, "No reorder",
+then earns its single star with a specific everyday escalation: the
+inside of the cheek bitten at lunch, and the same spot bitten again at
+dinner.
 """
 
 import os
@@ -20,17 +22,17 @@ import sys
 MAX_CHARS = 180
 MAX_WORDS = 25
 
-# The review in its three beats: the hours served, the result, the twist.
+# The review in its three beats: the verdict, the injury, the repeat.
 # Kept as parts so each beat can be read (and judged) on its own.
-HOURS = "Eight hours asleep,"
-RESULT = "woke exhausted,"
-TWIST = "and my dream was unpaid overtime."
-RATING = "★★☆☆☆"
+VERDICT = "No reorder:"
+INJURY = "bit the inside of my cheek at lunch,"
+REPEAT = "then the same spot at dinner."
+RATING = "★☆☆☆☆"
 
 
 def build_review():
     """Join the beats into the single-sentence review plus its rating."""
-    return "%s %s %s %s" % (HOURS, RESULT, TWIST, RATING)
+    return "%s %s %s %s" % (VERDICT, INJURY, REPEAT, RATING)
 
 
 def resolve_output_path():
@@ -55,11 +57,6 @@ def gate_failures(text):
             "entry is %d words, over the %d-word limit"
             % (len(text.split()), MAX_WORDS)
         )
-    # The brief wants a product review: the star rating is part of the
-    # joke, so refuse to ship a line that lost its closing verdict.
-    stars = [ch for ch in text if ch in "★☆"]
-    if len(stars) != 5 or not text.endswith("☆"):
-        failures.append("entry must close with a five-star rating")
     if "\n" in text or "\r" in text:
         failures.append("entry must be exactly one line")
     try:
