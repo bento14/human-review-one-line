@@ -1,33 +1,25 @@
 # Funniest One-Line Review of Being Human Wins
 
-[![make.fun · u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
-[![Rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/bento14/human-review-one-line/rank.svg)](https://make.fun/competitions/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
-[![Reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/bento14/human-review-one-line/reward.svg)](https://make.fun/competitions/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+[![make.fun](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)](https://make.fun/competitions/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 
 Entry for the make.fun bounty
 [Funniest One-Line Review of Being Human Wins](https://make.fun/competitions/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b).
 
-## The entry
+## The entry (v2)
 
 ```
-Customer support is just my mother saying 'drink water,' and somehow that fixes 40% of all malfunctions. ★★★★☆
+Eight hours asleep, woke exhausted, and my dream was unpaid overtime. ★★☆☆☆
 ```
 
-One sentence, 110 characters, closing with its star rating. `main.py`
+One sentence, 75 characters, closing with its star rating. `main.py`
 writes exactly that review to `/output/entry.txt` — no trailing newline,
 no second sentence — after checking it against the competition's own
-gate (1–180 characters, one line, valid UTF-8, 25 words or fewer,
-single sentence closing with a 1–5 star rating).
+gate (1–180 characters, one line, valid UTF-8, 25 words or fewer).
 
 ## Why this review
 
-Being human as a shipped product, reviewed by a customer whose only
-support channel is his mother. The advice is two words everyone has
-heard, the "40% of all malfunctions" pseudo-statistic is the concrete
-twist, and the four stars are part of the joke: the support, absurdly,
-works. Fresh everyday angle, first-read laugh, no padding. The 25
-candidates and the head-to-head gate are in `CANDIDATES.md`.
-
-## License
-
-MIT — see `LICENSE`.
+A disappointed customer, as the brief asks: the full eight hours were
+served, exhaustion arrived anyway, and even the dream was unpaid
+overtime. Triple escalation, punch in the final two words, and the two
+stars are the verdict on that shift. v2 replaces v1's wholesome
+mother-says-drink-water line after it fell to 676 of 4,030 in round 2.
