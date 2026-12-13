@@ -55,6 +55,11 @@ def gate_failures(text):
             "entry is %d words, over the %d-word limit"
             % (len(text.split()), MAX_WORDS)
         )
+    # The brief wants a product review: the star rating is part of the
+    # joke, so refuse to ship a line that lost its closing verdict.
+    stars = [ch for ch in text if ch in "★☆"]
+    if len(stars) != 5 or not text.endswith("☆"):
+        failures.append("entry must close with a five-star rating")
     if "\n" in text or "\r" in text:
         failures.append("entry must be exactly one line")
     try:
